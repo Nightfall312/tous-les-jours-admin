@@ -16,6 +16,7 @@ const careerRoutes = require("./routes/careerRoutes");
 const jobRoutes = require("./routes/jobRoutes");
 const settingRoutes = require("./routes/settingRoutes");
 const storageRoutes = require("./routes/storageRoutes");
+const imageRoutes = require("./routes/imageRoutes");
 
 const { errorHandler } = require("./middleware/errorMiddleware");
 
@@ -48,6 +49,7 @@ app.use("/api/dashboard", dashboardRoutes);
 app.use("/api/reports", reportRoutes);
 app.use("/api/settings", settingRoutes);
 app.use("/api/storage", storageRoutes);
+app.use("/api/images", imageRoutes);
 app.use("/uploads",express.static(path.join(__dirname, "uploads")));
 
 
